@@ -43,7 +43,7 @@ st.markdown('<div class="gradient-title">🤖 GenAI Triage & Action Gateway</div
 st.markdown('<div class="subtitle">Intelligent pre-processor to categorize, analyze sentiment, and route customer tickets.</div>', unsafe_allow_html=True)
 
 # Sidebar configuration
-st.sidebar.image("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&h=150&q=80", use_container_width=True)
+st.sidebar.image("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&h=150&q=80", use_column_width=True)
 st.sidebar.title("🔑 Configuration")
 groq_api_key = st.sidebar.text_input(
     "Groq API Key",
