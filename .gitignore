@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Streamlit
+.streamlit/
+pages/
+
+# Environment variables
+.env
+
+# Docker / VS Code
+.vscode/
+.idea/
+.DS_Store
